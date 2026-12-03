@@ -43,13 +43,11 @@ import iconCoffeeBean from "@/assets/icon-coffeebean.png";
 import teamJessica from "@/assets/team-jessica.png";
 import teamRafaLeao from "@/assets/team-rafaleao.png";
 import teamJenn from "@/assets/team-jenn.png";
-import teamRafaJorio from "@/assets/team-rafaeljorio.png";
 
 const team = [
   { name: "Jessica Duque", role: "Game Designer & Lead Programmer", img: teamJessica },
   { name: "Rafael Leão", role: "Game Programmer", img: teamRafaLeao },
   { name: "Jennifer Duque", role: "Game Artist", img: teamJenn },
-  { name: "Rafael Jório", role: "Video Editor", img: teamRafaJorio },
 ];
 
 export const Route = createFileRoute("/")({
@@ -346,7 +344,7 @@ function Index() {
             heading="The Team Behind It"
             subtext="The friends pouring love into every pixel of Amara."
           />
-          <div className="mt-8 grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 max-w-3xl mx-auto">
             {team.map((m, i) => (
               <div
                 key={m.name}
