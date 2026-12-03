@@ -170,7 +170,7 @@ function Index() {
               </span>
             ))}
           </div>
-          <div className="mt-8 flex flex-col items-center gap-3">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
             <a
               href={STEAM_DEMO_URL}
               target="_blank"
@@ -382,7 +382,10 @@ function Index() {
           <p className="mt-2 text-sm text-[var(--amara-pink-border)]">
             We're a small game studio of friends — your support means the world to us.
           </p>
-          <div className="mt-6 flex flex-col items-center gap-2">
+          <p className="mt-6 text-xs font-extrabold uppercase tracking-widest text-[var(--amara-peach)]">
+            The biggest support? A wishlist.
+          </p>
+          <div className="mt-3 flex flex-wrap items-center justify-center gap-3">
             <a
               href={STEAM_DEMO_URL}
               target="_blank"
@@ -396,9 +399,6 @@ function Index() {
                 className="h-14 md:h-16 w-auto drop-shadow-[0_6px_0_rgba(0,0,0,0.35)]"
               />
             </a>
-            <p className="text-xs font-extrabold uppercase tracking-widest text-[var(--amara-peach)]">
-              The biggest support? A wishlist.
-            </p>
             <a
               href={STEAM_URL}
               target="_blank"
