@@ -21,8 +21,10 @@ import iconDiscord from "@/assets/icon-discord.png";
 import iconTiktok from "@/assets/icon-tiktok.png";
 import sparkle from "@/assets/sparkle.png";
 import wishlistSteam from "@/assets/wishlist-steam-en.png";
+import demoSteam from "@/assets/demo-steam-en.png";
 
 const STEAM_URL = "https://store.steampowered.com/app/4926820/Amara/";
+const STEAM_DEMO_URL = "https://store.steampowered.com/app/5639980/Amara_Demo/";
 
 import pixelPondLogo from "@/assets/pixel-pond-logo.png";
 import generalGameplay from "@/assets/general-gameplay.gif";
@@ -92,7 +94,6 @@ type SocialItem =
   | { type: "icon"; Icon: typeof Youtube; label: string; href: string };
 
 const socialsEN: SocialItem[] = [
-  { type: "img", src: iconInstagram, label: "Instagram", href: "https://www.instagram.com/amaraisagame/" },
   { type: "img", src: iconDiscord, label: "Discord", href: "https://discord.com/invite/xzgxcSYAMp" },
   { type: "icon", Icon: Youtube, label: "YouTube", href: "https://www.youtube.com/@amarathegame" },
 ];
@@ -169,19 +170,34 @@ function Index() {
               </span>
             ))}
           </div>
-          <a
-            href={STEAM_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-block transition-transform hover:scale-105 hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-[var(--amara-peach)]/60 rounded-2xl"
-            aria-label="Wishlist Amara on Steam"
-          >
-            <img
-              src={wishlistSteam}
-              alt="Wishlist Amara on Steam"
-              className="h-14 md:h-16 w-auto drop-shadow-[0_6px_0_rgba(0,0,0,0.25)]"
-            />
-          </a>
+          <div className="mt-8 flex flex-col items-center gap-3">
+            <a
+              href={STEAM_DEMO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block transition-transform hover:scale-105 hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-[var(--amara-peach)]/60 rounded-2xl"
+              aria-label="Play the Amara demo on Steam"
+            >
+              <img
+                src={demoSteam}
+                alt="Demo out now on Steam"
+                className="h-14 md:h-16 w-auto drop-shadow-[0_6px_0_rgba(0,0,0,0.25)]"
+              />
+            </a>
+            <a
+              href={STEAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block transition-transform hover:scale-105 hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-[var(--amara-peach)]/60 rounded-2xl"
+              aria-label="Wishlist Amara on Steam"
+            >
+              <img
+                src={wishlistSteam}
+                alt="Wishlist Amara on Steam"
+                className="h-14 md:h-16 w-auto drop-shadow-[0_6px_0_rgba(0,0,0,0.25)]"
+              />
+            </a>
+          </div>
         </div>
       </section>
 
@@ -367,6 +383,19 @@ function Index() {
             We're a small game studio of friends — your support means the world to us.
           </p>
           <div className="mt-6 flex flex-col items-center gap-2">
+            <a
+              href={STEAM_DEMO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block transition-transform hover:scale-105 hover:-translate-y-0.5 focus:outline-none focus:ring-4 focus:ring-[var(--amara-peach)]/60 rounded-2xl"
+              aria-label="Play the Amara demo on Steam"
+            >
+              <img
+                src={demoSteam}
+                alt="Demo out now on Steam"
+                className="h-14 md:h-16 w-auto drop-shadow-[0_6px_0_rgba(0,0,0,0.35)]"
+              />
+            </a>
             <p className="text-xs font-extrabold uppercase tracking-widest text-[var(--amara-peach)]">
               The biggest support? A wishlist.
             </p>
