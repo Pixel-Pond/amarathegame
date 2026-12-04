@@ -27,7 +27,6 @@ const STEAM_URL = "https://store.steampowered.com/app/4926820/Amara/";
 const STEAM_DEMO_URL = "https://store.steampowered.com/app/5639980/Amara_Demo/";
 
 import pixelPondLogo from "@/assets/pixel-pond-logo.png";
-import generalGameplay from "@/assets/general-gameplay.gif";
 import catAlufo from "@/assets/cat-alufo.gif";
 import rebeca from "@/assets/rebeca.png";
 import amaraCupLogo from "@/assets/amara-cup-logo.png";
@@ -205,12 +204,17 @@ function Index() {
       <section style={{ backgroundColor: "var(--amara-cream)" }}>
         <div className="max-w-4xl mx-auto px-6 py-16">
           <SectionHeader heading="Meet Amara" />
-          <div className="mt-6 flex justify-center">
-            <img
-              src={generalGameplay}
-              alt="Amara gameplay"
-              className="w-full max-w-2xl h-auto rounded-2xl border-4 border-[var(--amara-rose)] shadow-lg amara-pixel"
-            />
+          <div className="mt-6 mx-auto w-full max-w-2xl overflow-hidden rounded-2xl border-4 border-[var(--amara-rose)] shadow-lg">
+            <div className="aspect-video w-full bg-[var(--amara-dark)]">
+              <iframe
+                src="https://www.youtube.com/embed/dw3EUsPPaDA?rel=0"
+                title="Amara — official trailer"
+                className="h-full w-full"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
           </div>
           <p className="mt-6 text-center text-base font-bold text-[var(--amara-dark)]">
             A cozy management game where Rebeca runs a café for talking cats!
