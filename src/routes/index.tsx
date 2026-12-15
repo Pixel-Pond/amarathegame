@@ -42,11 +42,13 @@ import iconCoffeeBean from "@/assets/icon-coffeebean.png";
 import teamJessica from "@/assets/team-jessica.png";
 import teamRafaLeao from "@/assets/team-rafaleao.png";
 import teamJenn from "@/assets/team-jenn.png";
+import teamEstopa from "@/assets/team-estopa.jpeg.asset.json";
 
-const team = [
+const team: { name: string; role: string; img: string; instagram?: string }[] = [
   { name: "Jessica Duque", role: "Game Designer & Lead Programmer", img: teamJessica },
-  { name: "Rafael Leão", role: "Game Programmer", img: teamRafaLeao },
-  { name: "Jennifer Duque", role: "Game Artist", img: teamJenn },
+  { name: "Rafael Leão", role: "Programmer", img: teamRafaLeao },
+  { name: "Jennifer Duque", role: "Artist", img: teamJenn },
+  { name: "Estopa", role: "Composer", img: teamEstopa.url, instagram: "Estopa___" },
 ];
 
 export const Route = createFileRoute("/")({
@@ -60,6 +62,8 @@ export const Route = createFileRoute("/")({
           "Amara is a cozy narrative-driven management game by Pixel Pond. Craft drinks, serve talking cats, and uncover a deeper story. Coming Q2 2027 on PC.",
       },
       { property: "og:title", content: "Amara — A cozy café game with a twist" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         property: "og:description",
         content: "An indie narrative-driven management game by Pixel Pond. Coming Q2 2027 on PC.",
@@ -348,15 +352,27 @@ function Index() {
             heading="The Team Behind It"
             subtext="The friends pouring love into every pixel of Amara."
           />
-          <div className="mt-8 grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 max-w-3xl mx-auto">
+          <div className="mt-8 grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 max-w-5xl mx-auto">
             {team.map((m, i) => (
               <div
                 key={m.name}
                 className="amara-card flex flex-col items-center bg-[var(--amara-rose)] rounded-2xl border-4 border-[var(--amara-pink-border)] p-4 shadow-md"
                 style={{ animationDelay: `${i * 80}ms` }}
               >
-                <div className="w-full bg-[var(--amara-pink-light)] rounded-xl border-2 border-[var(--amara-pink-border)] py-2 px-3 text-center">
+                <div className="w-full bg-[var(--amara-pink-light)] rounded-xl border-2 border-[var(--amara-pink-border)] py-2 px-3 text-center min-h-[4.25rem] flex flex-col items-center justify-center">
                   <p className="text-sm font-extrabold text-[var(--amara-rose)]">{m.name}</p>
+                  {m.instagram && (
+                    <a
+                      href={`https://www.instagram.com/${m.instagram}/`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${m.name} on Instagram: @${m.instagram}`}
+                      className="mt-1 inline-flex items-center gap-1.5 text-xs font-bold text-[var(--amara-rose)] hover:text-[var(--amara-dark)] transition-colors"
+                    >
+                      <img src={iconInstagram} alt="" className="w-4 h-4 object-contain" />
+                      @{m.instagram}
+                    </a>
+                  )}
                 </div>
                 <div className="mt-3 w-full aspect-square overflow-hidden rounded-xl border-2 border-[var(--amara-pink-border)] bg-[var(--amara-cream)]">
                   <img src={m.img} alt={m.name} className="w-full h-full object-cover" />
