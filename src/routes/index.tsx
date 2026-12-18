@@ -27,8 +27,8 @@ const STEAM_URL = "https://store.steampowered.com/app/4926820/Amara/";
 const STEAM_DEMO_URL = "https://store.steampowered.com/app/5639980/Amara_Demo/";
 
 import pixelPondLogo from "@/assets/pixel-pond-logo.png";
-import pepito from "@/assets/pepito-idle.gif.asset.json";
-import rebeca from "@/assets/rebeca-idle-updated.gif.asset.json";
+import pepito from "@/assets/pepito-idle.gif";
+import rebeca from "@/assets/rebeca-idle-updated.gif";
 import amaraCupLogo from "@/assets/amara-cup-logo.png";
 import iconCold from "@/assets/icon-cold.png";
 import iconHot from "@/assets/icon-hot.png";
@@ -42,13 +42,13 @@ import iconCoffeeBean from "@/assets/icon-coffeebean.png";
 import teamJessica from "@/assets/team-jessica.png";
 import teamRafaLeao from "@/assets/team-rafaleao.png";
 import teamJenn from "@/assets/team-jenn.png";
-import teamEstopa from "@/assets/team-estopa.jpeg.asset.json";
+import teamEstopa from "@/assets/team-estopa.jpeg";
 
 const team: { name: string; role: string; img: string; instagram?: string }[] = [
   { name: "Jessica Duque", role: "Game Designer & Lead Programmer", img: teamJessica },
   { name: "Rafael Leão", role: "Programmer", img: teamRafaLeao },
   { name: "Jennifer Duque", role: "Artist", img: teamJenn },
-  { name: "Estopa", role: "Composer", img: teamEstopa.url, instagram: "Estopa___" },
+  { name: "Estopa", role: "Composer", img: teamEstopa, instagram: "Estopa___" },
 ];
 
 export const Route = createFileRoute("/")({
@@ -234,7 +234,7 @@ function Index() {
           <SectionHeader heading="A day in Rebeca's life" />
           <div className="flex items-end justify-center gap-8 mt-4">
             <img
-              src={pepito.url}
+              src={pepito}
               alt=""
               aria-hidden
               loading="lazy"
@@ -263,7 +263,7 @@ function Index() {
               ))}
             </div>
             <img
-              src={rebeca.url}
+              src={rebeca}
               alt=""
               aria-hidden
               loading="lazy"
