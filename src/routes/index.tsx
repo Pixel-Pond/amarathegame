@@ -27,8 +27,8 @@ const STEAM_URL = "https://store.steampowered.com/app/4926820/Amara/";
 const STEAM_DEMO_URL = "https://store.steampowered.com/app/5639980/Amara_Demo/";
 
 import pixelPondLogo from "@/assets/pixel-pond-logo.png";
-import catAlufo from "@/assets/cat-alufo.gif";
-import rebeca from "@/assets/rebeca.png";
+import pepito from "@/assets/pepito-idle.gif.asset.json";
+import rebeca from "@/assets/rebeca-idle.gif.asset.json";
 import amaraCupLogo from "@/assets/amara-cup-logo.png";
 import iconCold from "@/assets/icon-cold.png";
 import iconHot from "@/assets/icon-hot.png";
@@ -234,9 +234,12 @@ function Index() {
           <SectionHeader heading="A day in Rebeca's life" />
           <div className="flex items-end justify-center gap-8 mt-4">
             <img
-              src={catAlufo}
+              src={pepito.url}
               alt=""
               aria-hidden
+              loading="lazy"
+              width={385}
+              height={750}
               className="hidden md:block w-24 lg:w-28 h-auto amara-pixel shrink-0"
               style={{ imageRendering: "pixelated" }}
             />
@@ -260,9 +263,12 @@ function Index() {
               ))}
             </div>
             <img
-              src={rebeca}
+              src={rebeca.url}
               alt=""
               aria-hidden
+              loading="lazy"
+              width={335}
+              height={1000}
               className="hidden md:block w-16 lg:w-20 h-auto amara-pixel shrink-0"
             />
           </div>
