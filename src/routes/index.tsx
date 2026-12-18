@@ -28,7 +28,7 @@ const STEAM_DEMO_URL = "https://store.steampowered.com/app/5639980/Amara_Demo/";
 
 import pixelPondLogo from "@/assets/pixel-pond-logo.png";
 import pepito from "@/assets/pepito-idle.gif.asset.json";
-import rebeca from "@/assets/rebeca-idle.gif.asset.json";
+import rebeca from "@/assets/rebeca-idle-updated.gif.asset.json";
 import amaraCupLogo from "@/assets/amara-cup-logo.png";
 import iconCold from "@/assets/icon-cold.png";
 import iconHot from "@/assets/icon-hot.png";
@@ -268,7 +268,7 @@ function Index() {
               aria-hidden
               loading="lazy"
               width={335}
-              height={1000}
+              height={1010}
               className="hidden md:block w-16 lg:w-20 h-auto amara-pixel shrink-0"
             />
           </div>
