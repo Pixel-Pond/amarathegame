@@ -240,7 +240,7 @@ function Index() {
               loading="lazy"
               width={385}
               height={750}
-              className="hidden md:block w-24 lg:w-28 h-auto amara-pixel shrink-0"
+              className="hidden md:block w-20 lg:w-24 h-auto amara-pixel shrink-0"
               style={{ imageRendering: "pixelated" }}
             />
             <div className="grid md:grid-cols-3 gap-4 flex-1">
